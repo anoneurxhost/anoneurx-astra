@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /auth
+Disallow: /login
+Disallow: /signup
+
+Sitemap: https://astra.anoneurx.com/sitemap.xml
